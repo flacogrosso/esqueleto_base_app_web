@@ -1,0 +1,7 @@
+streamlit
+pandas
+requests
+numpy
+streamlit-js-eval
+mercadopago
+psycopg2-binary
